@@ -1,0 +1,19 @@
+# Python
+_pycache_/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Application data
+data/
+visits.txt
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
